@@ -16,7 +16,6 @@ Motors and power delivery components
 Gear ratios and drivetrain configurations
 Wheel types, tire materials, and traction characteristics
 Chassis geometry, rigidity, and weight distribution
-
 Component choices were based on documented specifications, testing observations, and alignment with TSA competition requirements.
 
 Mechanical System Integration
@@ -25,7 +24,6 @@ System integration work included:
 Assembly and alignment of drivetrain and steering mechanisms
 Optimization of gear trains for appropriate torque–speed balance
 Structural reinforcement to improve durability and consistency
-
 Design decisions were refined iteratively based on observed mechanical behavior during testing.
 
 Testing and Evaluation
